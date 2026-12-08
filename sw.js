@@ -1,6 +1,6 @@
 // Fifth Wheel: use the newest version when online, the saved copy when offline
 const CACHE = 'fifth-wheel';
-const FILES = ['./', 'icon.png'];
+const FILES = ['./', 'manifest.webmanifest', 'icon.png', 'icon-192.png', 'icon-maskable.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
 });

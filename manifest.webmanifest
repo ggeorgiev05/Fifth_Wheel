@@ -1,0 +1,31 @@
+{
+  "name": "Fifth Wheel",
+  "short_name": "Fifth Wheel",
+  "description": "A relaxed ear trainer: hear a hidden note over a drone and find it on the color wheel.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#19191b",
+  "theme_color": "#19191b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
